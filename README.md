@@ -1,24 +1,17 @@
 # Sharada Portfolio
 
-Single-page AI Engineer portfolio for Sharada Pujari.
+**Live:** https://sharada-pujari.github.io/
 
-**Live:** https://sharada-pujari.github.io/sharada-portfolio/
-
-## Local development
+## Local
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## Deploy
 
-```bash
-npm run build
-npm run preview
-```
-
-## Deploy (GitHub Pages)
+Publishes to the short root site URL (not `/sharada-portfolio/`):
 
 ```bash
 npm run deploy
