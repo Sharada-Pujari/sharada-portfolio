@@ -131,22 +131,24 @@ export const projects: Project[] = [
     github: "https://github.com/Sharada-Pujari/offer-lens",
   },
   {
-    id: "curific",
-    name: "Curific",
-    category: "AI-Powered Medical E-commerce Assistant",
+    id: "agentic-support",
+    name: "Agentic Customer Support",
+    category: "Multi-Agent Support System",
     accent: "from-pink-500 to-yellow-400",
     short:
-      "Medical e-commerce portal plus WhatsApp AI assistant Sana for products, stock, and leads.",
+      "Multi-agent support desk with policy RAG, order tools, and human-approved refunds.",
     description:
-      "An AI-powered medical e-commerce solution that combines a React-based portal, backend APIs, and a WhatsApp AI assistant called Sana.",
+      "A multi-agent customer support application that understands queries, retrieves company policies with RAG, checks order and refund eligibility through tools, and executes permitted operations only after human approval.",
     features: [
-      "Product and medical supply information",
-      "Product pricing and stock information",
-      "SKU and order-related API integration",
-      "Lead management",
-      "WhatsApp AI assistant",
+      "Supervisor agent plans the request and routes specialist agents",
+      "Policy retrieval with grounded, cited answers",
+      "Order status and eligibility checks via database tools",
+      "Refund and cancellation flows with human-in-the-loop approval",
+      "Traceable agent decisions for safer support operations",
     ],
-    stack: ["React", "Python", "APIs", "Generative AI", "LLMs"],
+    stack: ["Python", "LangGraph", "LangChain", "RAG", "PostgreSQL", "Streamlit"],
+    github: "https://github.com/Sharada-Pujari/agentic-customer-support",
+    live: "https://northstar-support-sp8q.onrender.com/",
   },
 ];
 
