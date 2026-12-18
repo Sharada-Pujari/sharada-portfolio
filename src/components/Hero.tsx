@@ -84,7 +84,7 @@ export default function Hero() {
           <img
             src={profile.photo}
             alt="Sharada Pujari"
-            className="aspect-[4/5] w-full rounded-[1.2rem] object-cover object-[center_18%]"
+            className="aspect-square w-full rounded-[1.2rem] object-cover object-top"
           />
           <div className="mt-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
             <p className="font-[family-name:var(--font-display)] text-sm font-semibold text-white">

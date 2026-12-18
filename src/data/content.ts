@@ -174,18 +174,18 @@ export const certifications = [
     file: `${import.meta.env.BASE_URL}certificates/bharat-ai-expert.pdf`,
   },
   {
-    title: "Bharat AI Quest 2025 — Top Performer / Finalist",
-    issuer: "IIT Bombay · NPCI & NVIDIA",
+    title: "Certificate of Participation — AI for Students",
+    issuer: "NxtWave",
     description:
-      "National Top Performer and finalist at Bharat AI Quest 2025, held at IIT Bombay.",
-    file: `${import.meta.env.BASE_URL}certificates/bharat-ai-quest.pdf`,
+      "Participated in the workshop by AI expert Mr. Abhinav Devaguptapu on ‘AI for Students: Build Your Own Generative AI Model’.",
+    file: `${import.meta.env.BASE_URL}certificates/nxtwave-ai-workshop.png`,
   },
   {
-    title: "Global Fintech Fest (GFF) 2025 Attendee",
-    issuer: "GFF · Mumbai (Bombay)",
+    title: "Java Programming with JDBC",
+    issuer: "APTTECH Campus Recruitment Training",
     description:
-      "Attended Global Fintech Fest 2025 in Mumbai, engaging with fintech and AI industry sessions.",
-    file: `${import.meta.env.BASE_URL}certificates/gff-2025.pdf`,
+      "Completed a 3-month certificate in Java Programming with Java Database Connectivity (October 2023 – January 2024) with Grade A. Certificate ID: JDB106.",
+    file: `${import.meta.env.BASE_URL}certificates/apttech-java-jdbc.png`,
   },
   {
     title: "Adobe India Hackathon",
