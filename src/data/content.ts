@@ -1,0 +1,196 @@
+export const profile = {
+  name: "Sharada Pujari",
+  title: "AI Engineer | Generative AI Developer",
+  email: "sharadapujari7709@gmail.com",
+  phone: "+91 77740 37709",
+  location: "India",
+  linkedin: "https://linkedin.com/in/sharada-pujari-978aa2268",
+  github: "https://github.com/Sharada-Pujari",
+  resume: `${import.meta.env.BASE_URL}Sharada_Pujari_Resume.pdf`,
+  photo: `${import.meta.env.BASE_URL}images/sharada.jpg`,
+};
+
+export const navLinks = [
+  { href: "#home", label: "Home" },
+  { href: "#about", label: "About" },
+  { href: "#skills", label: "Skills" },
+  { href: "#projects", label: "Projects" },
+  { href: "#experience", label: "Experience" },
+  { href: "#certifications", label: "Certifications" },
+  { href: "#contact", label: "Contact" },
+];
+
+export const skillGroups = [
+  {
+    title: "Programming Languages",
+    items: ["Python", "Java", "SQL"],
+  },
+  {
+    title: "AI & Machine Learning",
+    items: ["Machine Learning", "Deep Learning", "Natural Language Processing", "Scikit-learn", "Pandas"],
+  },
+  {
+    title: "Generative AI",
+    items: [
+      "Large Language Models (LLMs)",
+      "Retrieval-Augmented Generation (RAG)",
+      "LangChain",
+      "LangGraph",
+      "Prompt Engineering",
+      "AI Agents",
+      "Vector Databases",
+      "Embeddings",
+    ],
+  },
+  {
+    title: "Backend Development",
+    items: ["FastAPI", "Flask", "REST APIs", "API Integration"],
+  },
+  {
+    title: "Database",
+    items: ["MySQL", "Qdrant", "PostgreSQL", "MongoDB"],
+  },
+  {
+    title: "Developer Tools",
+    items: ["Git", "GitHub", "VS Code", "Docker"],
+  },
+];
+
+export type Project = {
+  id: string;
+  name: string;
+  category: string;
+  accent: string;
+  short: string;
+  description: string;
+  features: string[];
+  stack: string[];
+  github?: string;
+  live?: string;
+};
+
+export const projects: Project[] = [
+  {
+    id: "knowflow",
+    name: "KnowFlow AI",
+    category: "Enterprise Knowledge Assistant",
+    accent: "from-indigo-500 to-cyan-400",
+    short:
+      "Enterprise knowledge assistant for authorized document Q&A with citations and role-based access.",
+    description:
+      "An enterprise knowledge assistant that allows administrators to upload company documents and employees to ask questions based on authorized documents.",
+    features: [
+      "Admin and employee experiences",
+      "Document upload and management",
+      "Role-based document access",
+      "RAG-based question answering",
+      "Context-based responses with citations",
+      "Python-based calculations for business data",
+    ],
+    stack: ["Python", "FastAPI", "LLMs", "RAG", "Vector Database", "React"],
+    github: "https://github.com/Sharada-Pujari/knowflow-ai",
+    live: "https://knowflow-jvri.onrender.com/",
+  },
+  {
+    id: "documind",
+    name: "DocuMind AI",
+    category: "Document Research Assistant",
+    accent: "from-fuchsia-500 to-orange-400",
+    short:
+      "Document research assistant with hybrid retrieval, reranking, and page-level citations.",
+    description:
+      "An AI-powered document research assistant that processes company documents and answers questions using relevant retrieved information.",
+    features: [
+      "PDF, DOCX and TXT document processing",
+      "Text extraction and chunking",
+      "Vector embeddings",
+      "Hybrid retrieval using dense search and BM25",
+      "Reranking relevant results",
+      "Evidence-based answers with document and page citations",
+    ],
+    stack: ["Python", "RAG", "Qdrant", "BM25", "Embeddings", "LLMs"],
+    github: "https://github.com/Sharada-Pujari/documind",
+  },
+  {
+    id: "offer-lens",
+    name: "Offer Lens",
+    category: "AI-Powered Job Offer Analyzer",
+    accent: "from-cyan-400 to-blue-500",
+    short:
+      "Helps students evaluate placement and job messages before they reply — with signals and a checklist.",
+    description:
+      "An AI-powered application that helps students and job seekers evaluate job-related messages and offers before responding.",
+    features: [
+      "Analyze job offers and recruitment messages",
+      "Identify suspicious or concerning statements",
+      "Explain the reasons behind the analysis",
+      "Provide a practical verification checklist",
+      "Answer questions based on the submitted message",
+    ],
+    stack: ["Python", "Generative AI", "LLMs", "Prompt Engineering", "APIs"],
+    github: "https://github.com/Sharada-Pujari/offer-lens",
+  },
+  {
+    id: "curific",
+    name: "Curific",
+    category: "AI-Powered Medical E-commerce Assistant",
+    accent: "from-pink-500 to-yellow-400",
+    short:
+      "Medical e-commerce portal plus WhatsApp AI assistant Sana for products, stock, and leads.",
+    description:
+      "An AI-powered medical e-commerce solution that combines a React-based portal, backend APIs, and a WhatsApp AI assistant called Sana.",
+    features: [
+      "Product and medical supply information",
+      "Product pricing and stock information",
+      "SKU and order-related API integration",
+      "Lead management",
+      "WhatsApp AI assistant",
+    ],
+    stack: ["React", "Python", "APIs", "Generative AI", "LLMs"],
+  },
+];
+
+export const experience = [
+  {
+    role: "AI Intern",
+    company: "1Gen",
+    duration: "February 2026 – Present",
+    points: [
+      "Contributing to Generative AI and LLM-based applications.",
+      "Working on prompt engineering and API integrations.",
+      "Developing AI-powered application features.",
+      "Contributing to backend and frontend development.",
+      "Working with modern AI technologies to develop practical solutions.",
+    ],
+  },
+];
+
+export const certifications = [
+  {
+    title: "Bharat AI Expert Certificate",
+    issuer: "NPCI and NVIDIA",
+    description:
+      "Recognized as Bharat AI Expert for excellence in AI learning and application under the NPCI & NVIDIA program.",
+    file: `${import.meta.env.BASE_URL}certificates/bharat-ai-expert.pdf`,
+  },
+  {
+    title: "Bharat AI Quest 2025 — Top Performer / Finalist",
+    issuer: "IIT Bombay · NPCI & NVIDIA",
+    description:
+      "National Top Performer and finalist at Bharat AI Quest 2025, held at IIT Bombay.",
+    file: `${import.meta.env.BASE_URL}certificates/bharat-ai-quest.pdf`,
+  },
+  {
+    title: "Global Fintech Fest (GFF) 2025 Attendee",
+    issuer: "GFF · Mumbai (Bombay)",
+    description:
+      "Attended Global Fintech Fest 2025 in Mumbai, engaging with fintech and AI industry sessions.",
+    file: `${import.meta.env.BASE_URL}certificates/gff-2025.pdf`,
+  },
+  {
+    title: "Adobe India Hackathon",
+    issuer: "Adobe",
+    description: "Advanced to Round 2 of the Adobe India Hackathon (2024).",
+    file: `${import.meta.env.BASE_URL}certificates/adobe-hackathon.pdf`,
+  },
+];
