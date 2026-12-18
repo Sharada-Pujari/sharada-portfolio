@@ -80,7 +80,7 @@ export default function Hero() {
         className="relative mx-auto w-full max-w-md"
       >
         <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-indigo-500/30 via-fuchsia-500/20 to-cyan-400/30 blur-2xl" />
-        <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-[#11152e] p-3 shadow-2xl shadow-indigo-950/40">
+        <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-gradient-to-br from-indigo-950 via-[#11152e] to-slate-950 p-3 shadow-2xl shadow-indigo-950/40">
           <img
             src={profile.photo}
             alt="Sharada Pujari"
