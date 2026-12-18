@@ -7,7 +7,6 @@ export const profile = {
   linkedin: "https://linkedin.com/in/sharada-pujari-978aa2268",
   github: "https://github.com/Sharada-Pujari",
   resume: `${import.meta.env.BASE_URL}Sharada_Pujari_Resume.pdf`,
-  photo: `${import.meta.env.BASE_URL}images/sharada.jpg`,
 };
 
 export const navLinks = [

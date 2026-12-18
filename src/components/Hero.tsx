@@ -4,11 +4,15 @@ import { profile } from "../data/content";
 
 export default function Hero() {
   return (
-    <section id="home" className="section-wrap grid min-h-screen items-center gap-10 pb-16 pt-28 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:pt-24">
+    <section
+      id="home"
+      className="section-wrap flex min-h-screen items-center pb-16 pt-28 lg:pt-24"
+    >
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
+        className="max-w-3xl"
       >
         <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-indigo-500/10 px-3.5 py-1.5 text-sm font-medium text-cyan-200">
           <Sparkles size={15} />
@@ -20,7 +24,10 @@ export default function Hero() {
         <p className="mt-3 text-xl font-semibold text-indigo-200 sm:text-2xl">
           {profile.title}
         </p>
-        <p className="mt-5 max-w-xl text-[1.08rem] leading-relaxed text-slate-300 sm:text-[1.15rem]">
+        <p className="mt-3 text-base font-medium text-cyan-300/90">
+          AI Intern @ 1Gen · GenAI · RAG · LLM apps · FastAPI
+        </p>
+        <p className="mt-5 max-w-2xl text-[1.08rem] leading-relaxed text-slate-300 sm:text-[1.15rem]">
           I&apos;m an AI Engineer passionate about building intelligent applications using
           Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and
           modern software development technologies. I enjoy transforming real-world problems
@@ -70,28 +77,6 @@ export default function Hero() {
           >
             <Mail size={20} />
           </a>
-        </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0, scale: 0.96 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8, delay: 0.15 }}
-        className="relative mx-auto w-full max-w-md"
-      >
-        <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-indigo-500/30 via-fuchsia-500/20 to-cyan-400/30 blur-2xl" />
-        <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-gradient-to-br from-indigo-950 via-[#11152e] to-slate-950 p-2.5 shadow-2xl shadow-indigo-950/40 sm:p-3">
-          <img
-            src={`${profile.photo}?v=nogoggles`}
-            alt="Sharada Pujari"
-            className="aspect-[4/5] w-full rounded-[1.15rem] object-cover object-[center_12%]"
-          />
-          <div className="mt-2.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
-            <p className="font-[family-name:var(--font-display)] text-sm font-semibold text-white">
-              AI Intern @ 1Gen
-            </p>
-            <p className="text-sm text-slate-400">GenAI · RAG · LLM apps · FastAPI</p>
-          </div>
         </div>
       </motion.div>
     </section>
