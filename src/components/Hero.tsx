@@ -80,13 +80,13 @@ export default function Hero() {
         className="relative mx-auto w-full max-w-md"
       >
         <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-indigo-500/30 via-fuchsia-500/20 to-cyan-400/30 blur-2xl" />
-        <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-gradient-to-br from-indigo-950 via-[#11152e] to-slate-950 p-3 shadow-2xl shadow-indigo-950/40">
+        <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-gradient-to-br from-indigo-950 via-[#11152e] to-slate-950 p-2.5 shadow-2xl shadow-indigo-950/40 sm:p-3">
           <img
-            src={profile.photo}
+            src={`${profile.photo}?v=nogoggles`}
             alt="Sharada Pujari"
-            className="aspect-square w-full rounded-[1.2rem] object-cover object-top"
+            className="aspect-[4/5] w-full rounded-[1.15rem] object-cover object-[center_12%]"
           />
-          <div className="mt-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+          <div className="mt-2.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3">
             <p className="font-[family-name:var(--font-display)] text-sm font-semibold text-white">
               AI Intern @ 1Gen
             </p>
